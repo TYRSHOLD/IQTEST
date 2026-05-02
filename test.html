@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice test — Mindful IQ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="quiz-page">
+    <header class="site-header">
+        <div class="container">
+            <a href="index.html" class="logo">Mindful IQ</a>
+            <p class="tagline">Practice session</p>
+            <nav class="nav" aria-label="Site">
+                <a href="index.html">Home</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="quiz-main">
+        <div class="container quiz-container">
+            <section id="view-pre" class="quiz-panel card" aria-labelledby="pre-heading">
+                <h1 id="pre-heading" class="quiz-title" tabindex="-1">Before we begin</h1>
+                <div class="quiz-pre-body">
+                    <p>This practice set works best when you answer <strong>honestly</strong>. There is no one judging you here—rough guesses still teach you something about how you think.</p>
+                    <p><strong>Confidence</strong> here means choosing an answer and moving on, not pretending to know. It is completely fine to be unsure; pick what feels most reasonable and keep going.</p>
+                    <p class="quiz-pre-note">You will see small bits of encouragement along the way. Breathe, read at your own pace, and treat it like a calm puzzle—not a verdict.</p>
+                </div>
+                <label class="quiz-check">
+                    <input type="checkbox" id="pre-understand" autocomplete="off">
+                    <span>I understand and I am ready to begin</span>
+                </label>
+                <div class="quiz-actions">
+                    <button type="button" class="btn btn-primary" id="btn-begin" disabled>Begin</button>
+                    <a href="index.html" class="btn btn-secondary">Back to home</a>
+                </div>
+            </section>
+
+            <section id="view-quiz" class="quiz-panel card" hidden aria-labelledby="quiz-question-heading">
+                <p class="quiz-progress-label" id="quiz-progress-label">Question 1 of 12</p>
+                <div class="quiz-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-labelledby="quiz-progress-label" id="quiz-progress-bar">
+                    <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+                </div>
+                <p class="quiz-encouragement" id="quiz-encouragement" aria-live="polite"></p>
+                <h2 id="quiz-question-heading" class="quiz-question" tabindex="-1"></h2>
+                <fieldset class="quiz-options" id="quiz-options">
+                    <legend class="visually-hidden">Choose an answer</legend>
+                </fieldset>
+                <div class="quiz-actions quiz-actions-spread">
+                    <button type="button" class="btn btn-secondary" id="btn-quit-save">Save &amp; exit</button>
+                    <button type="button" class="btn btn-primary" id="btn-next" disabled>Next</button>
+                </div>
+            </section>
+
+            <section id="view-debrief" class="quiz-panel card" hidden aria-labelledby="debrief-heading">
+                <h1 id="debrief-heading" class="quiz-title">How you did — the human version</h1>
+                <p class="quiz-debrief-lead">Here is what stood out from this short practice. These patterns are specific to <em>this</em> quiz, not a clinical label.</p>
+                <div class="quiz-debrief-block">
+                    <h2 class="quiz-debrief-sub">Strong points</h2>
+                    <p id="debrief-strong" class="quiz-debrief-text"></p>
+                </div>
+                <div class="quiz-debrief-block">
+                    <h2 class="quiz-debrief-sub">Room to grow</h2>
+                    <p id="debrief-weak" class="quiz-debrief-text"></p>
+                </div>
+                <div class="quiz-actions">
+                    <button type="button" class="btn btn-primary" id="btn-to-results">See your results</button>
+                </div>
+            </section>
+
+            <section id="view-results" class="quiz-panel card" hidden aria-labelledby="results-heading">
+                <h1 id="results-heading" class="quiz-title">Your results</h1>
+                <p class="quiz-score-line" id="results-score-line" tabindex="-1"></p>
+                <p class="quiz-band" id="results-band"></p>
+                <div class="quiz-results-explain" id="results-explain"></div>
+                <p class="quiz-disclaimer">For entertainment and self-reflection only—not a professional IQ score.</p>
+                <div class="quiz-actions">
+                    <a href="index.html" class="btn btn-primary">Back to home</a>
+                    <button type="button" class="btn btn-secondary" id="btn-restart">Start over</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>For entertainment and self-reflection only—not a clinical or diagnostic tool.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="quiz.js"></script>
+</body>
+</html>
